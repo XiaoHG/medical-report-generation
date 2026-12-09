@@ -1,0 +1,10 @@
+﻿字段,含义,取值示例,来源
+evidence_id,证据唯一编号,E-03,系统生成
+tooth_position,牙位或牙弓区域,右上颌中切牙,检测与标注
+surface,牙面,唇面,标注
+sign,征象,白垩色斑块,模型与标注
+negation,否定表述,未见缺损,文本解析与医生确认
+undetermined,不可判断,图像模糊,质量评估
+region_id,图像区域编号,R2,定位模型
+confidence,证据置信度,0.87,模型输出
+knowledge_ref,关联知识条目,KB-DF-003,检索模块
