@@ -1,0 +1,109 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="QQgkSxy4er48ELX7bLBL">
+    <mxGraphModel dx="1414" dy="849" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OEWnIXso2e7oD4qzyEli-83" edge="1" parent="1" source="OEWnIXso2e7oD4qzyEli-90" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="470" as="sourcePoint" />
+            <mxPoint x="1320" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-85" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" target="OEWnIXso2e7oD4qzyEli-84" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="470" as="sourcePoint" />
+            <mxPoint x="1390" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-84" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=none;fillColor=#1F2E37;fontColor=#1F2E37;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="395" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-87" edge="1" parent="1" source="OEWnIXso2e7oD4qzyEli-84" style="endArrow=none;html=1;rounded=0;" target="OEWnIXso2e7oD4qzyEli-86" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="470" as="sourcePoint" />
+            <mxPoint x="1390" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-86" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=none;fillColor=#013F4A;fontColor=#333333;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="655" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-89" edge="1" parent="1" source="OEWnIXso2e7oD4qzyEli-86" style="endArrow=none;html=1;rounded=0;" target="OEWnIXso2e7oD4qzyEli-88" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="697" y="470" as="sourcePoint" />
+            <mxPoint x="1390" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-88" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=none;fillColor=#0197B1;fontColor=#990000;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="915" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-91" edge="1" parent="1" source="OEWnIXso2e7oD4qzyEli-88" style="endArrow=none;html=1;rounded=0;" target="OEWnIXso2e7oD4qzyEli-90" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="983" y="470" as="sourcePoint" />
+            <mxPoint x="1390" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-90" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=none;fillColor=#C90A07;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="1175" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-92" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1;fontColor=#1F2E37;" value="2024" vertex="1">
+          <mxGeometry height="30" width="60" x="375" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-93" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1;fontColor=#013F4A;" value="2025" vertex="1">
+          <mxGeometry height="30" width="60" x="635" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-94" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1;fontColor=#0197B1;" value="2026" vertex="1">
+          <mxGeometry height="30" width="60" x="895" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-95" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1;fontColor=#C90A07;" value="整体不足" vertex="1">
+          <mxGeometry height="30" width="70" x="1150" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-96" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#013F4A;align=left;strokeColor=none;" value="尹等 | QOD-UNeXt 轻量化网络；DFID 数据集，牙齿分割 mIoU=0.89&lt;br&gt;Xu 等 | 掩码潜在 Transformer；DFID 数据集，QWK=0.88，macro-F1=0.84" vertex="1">
+          <mxGeometry height="107.5" width="270" x="530" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-97" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#0197B1;align=left;strokeColor=none;" value="&lt;div&gt;Li 等 | LD2Net 轻量化分级网络，大幅降低参数量与计算开销；DFID 数据集，参数量 2.1M，QWK=0.83&lt;/div&gt;" vertex="1">
+          <mxGeometry height="107.5" width="270" x="790" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-98" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#1F2E37;align=left;strokeColor=none;" value="Gu 等 | 大核卷积 U-Net 两阶段框架，分割 + CNN-Transformer 融合；自建氟斑牙数据集，QWK=0.86，macro-F1=0.82" vertex="1">
+          <mxGeometry height="107.5" width="270" x="270" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-99" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#C90A07;align=left;strokeColor=none;" value="均没有输出牙位、牙面、病灶征象的结构化证据" vertex="1">
+          <mxGeometry height="107.5" width="270" x="1050" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-108" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#013F4A;align=left;strokeColor=none;" value="Jang 等 |&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;影像引导知识检索框架；胸部 CT 数据集，引用支持率 0.79&lt;/span&gt;" vertex="1">
+          <mxGeometry height="107.5" width="270" x="530" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-109" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#0197B1;align=left;strokeColor=none;" value="&lt;div&gt;Lu 等 | MultiMed-RAG 多智能体推理；MedQA、MIMIC-CXR，幻觉率下降18.3%&lt;br&gt;Li 等 |&amp;nbsp;临床 RAG 评估方案，支持知识溯源版本管理&lt;/div&gt;" vertex="1">
+          <mxGeometry height="107.5" width="270" x="790" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-110" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#1F2E37;align=left;strokeColor=none;" value="Zhan 等 | MMRAG 多模态医学检索；OpenMED、PMC-VQA，Recall@5=0.81" vertex="1">
+          <mxGeometry height="107.5" width="270" x="270" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-111" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#C90A07;align=left;strokeColor=none;" value="缺少氟斑牙专用知识库，缺少影像征象驱动检索" vertex="1">
+          <mxGeometry height="107.5" width="270" x="1050" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-112" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#013F4A;align=left;strokeColor=none;" value="Ding 等 |&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;ITAdaptor 知识增强放射报告；MIMIC-CXR，BLEU-4=0.36，幻觉率 22.7%&lt;/span&gt;" vertex="1">
+          <mxGeometry height="107.5" width="270" x="530" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-113" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#0197B1;align=left;strokeColor=none;" value="&lt;div&gt;Wu 等 | 双阶段疾病感知报告生成；IU-Xray，字段 F1=0.84&lt;br&gt;Xiao 等 |&amp;nbsp;R3-Gen 知识图谱推理；胸透数据集，无依据陈述率下降21%&lt;/div&gt;" vertex="1">
+          <mxGeometry height="107.5" width="270" x="790" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-114" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#1F2E37;align=left;strokeColor=none;" value="Huang 等 | DAMPER 双阶段报告生成；IU-Xray，术语 F1=0.87" vertex="1">
+          <mxGeometry height="107.5" width="270" x="270" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-115" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fontColor=#FFFFFF;fontSize=14;fillColor=#C90A07;align=left;strokeColor=none;" value="缺少氟斑牙口内影像方案，大模型易产生幻觉" vertex="1">
+          <mxGeometry height="107.5" width="270" x="1050" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-118" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;size=20;fontSize=16;fontStyle=1;fillColor=#00CCCC;gradientColor=#003366;strokeColor=none;fontColor=#FFFFFF;" value="氟斑牙影像分级研究" vertex="1">
+          <mxGeometry height="107.5" width="120" x="160" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-119" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;size=20;fontSize=16;fontStyle=1;fillColor=#0197B1;gradientColor=#001933;strokeColor=none;fontColor=#FFFFFF;" value="医学知识库与检索增强 RAG" vertex="1">
+          <mxGeometry height="107.5" width="120" x="160" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="OEWnIXso2e7oD4qzyEli-120" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;size=20;fontSize=16;fontStyle=1;fillColor=#013F4A;gradientColor=#000000;strokeColor=none;fontColor=#FFFFFF;" value="医学辅助诊断报告生成" vertex="1">
+          <mxGeometry height="107.5" width="120" x="160" y="340" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
